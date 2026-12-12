@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bin-obaid-car-wash.vercel.app/sitemap.xml
